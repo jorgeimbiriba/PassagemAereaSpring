@@ -29,6 +29,4 @@ public class PassagemAereaInputDto {
         passagemaerea.setPreco(getPreco());
         return passagemaerea;
     }
-
-    
 }
