@@ -6,8 +6,7 @@ public class PassagemAereaOutputDto {
     private Long id;
     private String origem;
     private String destino;
-    public double preco;
-
+    private double preco;
     public PassagemAereaOutputDto(PassagemAerea passagemAerea){
         setOrigem(passagemAerea.getOrigem());
         setDestino(passagemAerea.destino);

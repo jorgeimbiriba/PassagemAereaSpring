@@ -15,7 +15,7 @@ import org.springframework.web.servlet.support.ServletUriComponentsBuilder;
 import com.tads.pacoteTurismo.dto.PassagemAereaOutputDto;
 
 @RestController
-@RequestMapping("/api/passagemaerea")
+@RequestMapping("/api/passagens")
 public class PassagemAereaController {
 
     @Autowired

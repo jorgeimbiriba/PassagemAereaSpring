@@ -54,9 +54,6 @@ public class PassagemAerea {
     public String toString() {
         return "Origem= " + origem +
                 "\nDestino= " + destino +
-                "\nCategoria= "  +
                 "\nPreco= " + String.format("%.2f", preco) ;
     }
-
-    
 }
