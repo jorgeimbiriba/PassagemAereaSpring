@@ -37,4 +37,14 @@ public class PassagemAereaService {
     public Optional<PassagemAereaOutputDto> getById(Long id) {
         return passagemAereaRepository.findById(id).map(PassagemAereaOutputDto::new);
     }
+
+    public PassagemAereaOutputDto create(PassagemAereaInputDto inputDto) {
+        PassagemAerea passagemAerea = inputDto.build();
+        int pontosCalculados = (int)(passagemAerea.getPreco() * 0.02);
+        passagemAerea.setPontos(pontosCalculados);
+        PassagemAerea salva = passagemAereaRepository.save(passagemAerea);
+        return new PassagemAereaOutputDto(salva);
+    }
+
+
 }

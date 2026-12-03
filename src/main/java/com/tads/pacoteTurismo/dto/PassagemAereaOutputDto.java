@@ -7,11 +7,14 @@ public class PassagemAereaOutputDto {
     private String origem;
     private String destino;
     public double preco;
+    public int pontos;
+
 
     public PassagemAereaOutputDto(PassagemAerea passagemAerea){
         setOrigem(passagemAerea.getOrigem());
         setDestino(passagemAerea.destino);
         setPreco(passagemAerea.preco);
+        setPontos(passagemAerea.getPontos());
     }
 
     public Long getId(){return id;}
@@ -42,4 +45,7 @@ public class PassagemAereaOutputDto {
         this.preco = preco;
     }
 
+
+    public int getPontos() { return pontos; }
+    public void setPontos(int pontos) { this.pontos = pontos; }
 }

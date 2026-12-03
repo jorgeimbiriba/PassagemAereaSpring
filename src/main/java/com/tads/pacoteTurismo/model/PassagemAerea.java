@@ -14,13 +14,17 @@ public class PassagemAerea {
 
     public double preco;
 
+    public int pontos;
+
     public PassagemAerea(){}
 
     public PassagemAerea(String origem, String destino, double preco) {
         this.origem = origem;
         this.destino = destino;
         this.preco = preco;
+        this.pontos= pontos;
     }
+
 
     public Long getId(){return id;}
 
@@ -49,6 +53,10 @@ public class PassagemAerea {
     public void setPreco(double preco) {
         this.preco = preco;
     }
+
+    public int getPontos(){return pontos;}
+
+    public void setPontos(double pontos) {this. pontos = pontos;}
 
     @Override
     public String toString() {

@@ -6,8 +6,11 @@ public class PassagemAereaInputDto {
     private String origem;
     private String destino;
     private double preco;
+    private double pontos;
 
-    public PassagemAereaInputDto(){}
+    public PassagemAereaInputDto(double pontos){
+        this.pontos = pontos;
+    }
 
     public String getOrigem(){return origem;}
 
@@ -21,12 +24,17 @@ public class PassagemAereaInputDto {
 
     public void setPreco(double preco){this.preco = preco;}
 
+    public double getPontos(){return pontos;}
+    public void  setPontos(double preco{this.preco=preco;})
+
 
     public PassagemAerea build(){
         PassagemAerea passagemaerea = new PassagemAerea();
         passagemaerea.setOrigem(getOrigem());
         passagemaerea.setDestino(getDestino());
         passagemaerea.setPreco(getPreco());
+        passagemaerea.setPontos(getPontos());
         return passagemaerea;
     }
+
 }
