@@ -30,6 +30,15 @@ public class PassagemAereaService {
 
     public PassagemAereaOutputDto create(PassagemAereaInputDto inputDto) {
         PassagemAerea passagemAerea = inputDto.build();
+        //alteração valor passagem por categoria - eduarda
+        if(passagemAerea.getCategoria().equals("economica")){
+            passagemAerea.setPreco(passagemAerea.getPreco());
+        }else if(passagemAerea.getCategoria().equals("normal")){
+            passagemAerea.setPreco(passagemAerea.getPreco() + (passagemAerea.getPreco() * 0.20));
+        } else if(passagemAerea.getCategoria().equals("executiva")) {
+            passagemAerea.setPreco(passagemAerea.getPreco() + (passagemAerea.getPreco() * 0.50));
+        }
+
         PassagemAerea salva = passagemAereaRepository.save(passagemAerea);
         return new PassagemAereaOutputDto(salva);
     }

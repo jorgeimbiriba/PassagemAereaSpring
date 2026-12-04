@@ -14,12 +14,15 @@ public class PassagemAerea {
 
     public double preco;
 
+    public String categoria;
+
     public PassagemAerea(){}
 
-    public PassagemAerea(String origem, String destino, double preco) {
+    public PassagemAerea(String origem, String destino, double preco, String categoria) {
         this.origem = origem;
         this.destino = destino;
         this.preco = preco;
+        this.categoria = categoria;
     }
 
     public Long getId(){return id;}
@@ -50,10 +53,20 @@ public class PassagemAerea {
         this.preco = preco;
     }
 
+    public String getCategoria() {
+        return categoria;
+    }
+
+    public void setCategoria(String categoria) {
+        this.categoria = categoria;
+    }
+
     @Override
     public String toString() {
         return "Origem= " + origem +
                 "\nDestino= " + destino +
-                "\nPreco= " + String.format("%.2f", preco) ;
+                "\nPreco= " + String.format("%.2f", preco) +
+                "\nCategoria=" + categoria;
+
     }
 }
